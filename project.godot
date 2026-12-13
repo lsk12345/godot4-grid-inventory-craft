@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+config/name="Grid Inventory & Crafting"
+run/main_scene="res://addons/grid_inventory_craft/demo.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://addons/grid_inventory_craft/icon.png"
+
+[display]
+window/size/viewport_width=1200
+window/size/viewport_height=630
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/grid_inventory_craft/plugin.cfg")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06, 0.1, 0.15, 1)
